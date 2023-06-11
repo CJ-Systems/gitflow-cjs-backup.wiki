@@ -1,6 +1,6 @@
 # Why another git-flow edition 
 git-flow CJS in an updated fork of git-flow AVH Edition with the goal of addressing some of the outstanding issues
-and pull requests on [gitflow-avh](https://github.com/petervanderdoes/gitflow-avh) and on [gitflow][https://github.com/nvie/gitflow]
+and pull requests on [gitflow-avh](https://github.com/petervanderdoes/gitflow-avh) and on [gitflow](https://github.com/nvie/gitflow)
 
 # What is git-flow AVH Edition
 git-flow AVH Edition is a collection of Git extensions to provide high-level 
