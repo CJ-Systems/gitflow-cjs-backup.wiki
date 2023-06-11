@@ -5,7 +5,7 @@ and pull requests on [gitflow-avh](https://github.com/petervanderdoes/gitflow-av
 # What is git-flow CJS Edition
 git-flow CJS Edition is a collection of Git extensions to provide high-level 
 repository operations for Vincent Driessen's [branching model](https://nvie.com/posts/a-successful-git-branching-model/).  
-The CJS Edition is a updated for of the AVH Edition. The AVH Edition adds more functionality to the existing git-flow and several of 
+The CJS Edition is a updated fork of the AVH Edition. The AVH Edition adds more functionality to the existing git-flow and several of 
 the internal commands have been rewritten to speed up the software. 
 
 ## Installing git-flow
