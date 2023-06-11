@@ -33,7 +33,7 @@ the internal commands have been rewritten to speed up the software.
 Visit the [FAQ Page](https://github.com/CJ-Systems/gitflow-cjs/wiki/FAQ).
 
 ## Contributing
-If you want to contribute to git-flow AVH edition there are some easy ways to 
+If you want to contribute to git-flow CJS edition there are some easy ways to 
 help out.
 
 The most important and easiest way to contribute is by using the 
