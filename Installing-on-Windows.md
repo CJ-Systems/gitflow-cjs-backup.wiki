@@ -21,7 +21,7 @@ during installation).
 You can either install a stable version or the developer version, simply run 
 this command from a Cygwin shell in your `$HOME` and replace `<state>` with either stable or develop
 
-	$ wget -q -O - --no-check-certificate https://raw.githubusercontent.com/petervanderdoes/gitflow/develop/contrib/gitflow-installer.sh
+	$ wget -q -O - --no-check-certificate https://raw.githubusercontent.com/CJ-Systems/gitflow-cjs/develop/contrib/gitflow-installer.sh
 	$ ./gitflow-installer.sh install <state>
 	$ rm -rf gitflow gitflow-installer.sh
 
@@ -44,17 +44,17 @@ Download the [getopt archive](http://bit.ly/T5ZMHE) which I created. Extract the
 Open the GitHub for Windows Git Shell and check that you are in the GitHub root directory e.g. `C:\GitHub>`
 Clone the GitFlow folder with 
 
-	C:\GitHub> git clone --recursive git://github.com/petervanderdoes/gitflow.git
+	C:\GitHub> git clone https://github.com/CJ-Systems/gitflow-cjs.git
 
-This will clone the GitFlow code into a new `gitflow` folder in your GitHub directory. You can select a different location if you prefer or you can remove the GitFlow clone later.
+This will clone the GitFlow code into a new `gitflow-cjs` folder in your GitHub directory. You can select a different location if you prefer or you can remove the GitFlow clone later.
 
 Change to the GitFlow directory:
 
-	C:\GitHub> cd gitflow
+	C:\GitHub> cd gitflow-cjs
 
 Run the `msysgit-install` script with the location as a parameter. For example:
 
-	C:\GitHub\gitflow [develop]> contrib\msysgit-install.cmd "C:\Users\USER_NAME\AppData\Local\GitHub\PortableGit_8810fd5c2c79c73adcc73fd0825f3b32fdb816e7"
+	C:\GitHub\gitflow-cjs [develop]> contrib\msysgit-install.cmd "C:\Users\USER_NAME\AppData\Local\GitHub\PortableGit_8810fd5c2c79c73adcc73fd0825f3b32fdb816e7"
 
 Note: Replace `PortableGit_8810fd5c2c79c73adcc73fd0825f3b32fdb816e7` with the name of your directory; you do not need the \bin at the end.
 

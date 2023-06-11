@@ -1,3 +1,10 @@
+* **Why git-flow CJS?**
+
+There are a number of outstanding issues and pull requests open on both
+[gitflow-avh](https://github.com/petervanderdoes/gitflow-avh) and on
+[gitflow](https://github.com/nvie/gitflow). This "edition" of git-flow hopes
+to address some of those issues and pull requests.
+
 * **Why a separate edition of git-flow?**
 
   As we were in need of the implementation of hooks and filters in git-flow, we
@@ -46,6 +53,6 @@
   Long term support of old releases is a use case that not covered in the [original 
   description of Git Flow](https://nvie.com/posts/a-successful-git-branching-model/). You might for instance have customers running old releases 
   that still require bugfixes and maintenance, even though newer versions have long 
-  since replaced them. The [`git flow support`](https://github.com/petervanderdoes/gitflow-avh/wiki/Reference:-git-flow-support)
+  since replaced them. The [`git flow support`](https://github.com/CJ-Systems/gitflow-cjs/wiki/Reference:-git-flow-support)
   command creates branches that are _not supposed to be merged back into master_. 
   More info: [SO](https://stackoverflow.com/a/16866118/200987)
