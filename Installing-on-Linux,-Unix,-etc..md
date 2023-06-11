@@ -18,12 +18,12 @@ excellent git-flow installer, which can be run using the following command:
 
 For the develop version:
 
-	$ wget -q  https://raw.githubusercontent.com/CJ-Systems/gitflow-cjsdevelop/contrib/gitflow-installer.sh && sudo bash gitflow-installer.sh install develop; rm gitflow-installer.sh
+	$ wget -q  https://raw.githubusercontent.com/CJ-Systems/gitflow-cjs/develop/contrib/gitflow-installer.sh && sudo bash gitflow-installer.sh install develop; rm gitflow-installer.sh
 
 Option for `cURL` downloading:
 
-	$ curl --silent --location  https://raw.githubusercontent.com/CJ-Systems/gitflow-cjsdevelop/contrib/gitflow-installer.sh --output ./gitflow-installer.sh
+	$ curl --silent --location  https://raw.githubusercontent.com/CJ-Systems/gitflow-cjs/develop/contrib/gitflow-installer.sh --output ./gitflow-installer.sh
 
 For the stable release:
 
-	$ wget -q  https://raw.githubusercontent.com/CJ-Systems/gitflow-cjsdevelop/contrib/gitflow-installer.sh && sudo bash gitflow-installer.sh install stable; rm gitflow-installer.sh
+	$ wget -q  https://raw.githubusercontent.com/CJ-Systems/gitflow-cjs/develop/contrib/gitflow-installer.sh && sudo bash gitflow-installer.sh install stable; rm gitflow-installer.sh
